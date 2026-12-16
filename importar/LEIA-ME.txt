@@ -1,0 +1,5 @@
+Coloque nesta pasta a planilha de dispositivos exportada do Defense IA
+(Configuracoes > Dispositivos > Exportar).
+
+Se a planilha tiver a coluna de senhas, apague essa coluna antes de copiar.
+As senhas serao digitadas depois, dentro do PP Security.

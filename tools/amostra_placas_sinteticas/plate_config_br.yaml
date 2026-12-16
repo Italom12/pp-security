@@ -1,0 +1,9 @@
+# Placas do Brasil: 7 caracteres (ABC1D23 ou ABC1234).
+max_plate_slots: 7
+alphabet: '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ_'
+pad_char: '_'
+img_height: 70
+img_width: 140
+keep_aspect_ratio: false
+interpolation: linear
+image_color_mode: grayscale

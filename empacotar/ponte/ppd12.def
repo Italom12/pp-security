@@ -1,0 +1,22 @@
+LIBRARY ppd12.dll
+EXPORTS
+    D3D12CoreCreateLayeredDevice = stub_D3D12CoreCreateLayeredDevice
+    D3D12CoreGetLayeredDeviceSize = stub_D3D12CoreGetLayeredDeviceSize
+    D3D12CoreRegisterLayers = stub_D3D12CoreRegisterLayers
+    D3D12CreateDevice = stub_D3D12CreateDevice
+    D3D12CreateRootSignatureDeserializer = stub_D3D12CreateRootSignatureDeserializer
+    D3D12CreateVersionedRootSignatureDeserializer = stub_D3D12CreateVersionedRootSignatureDeserializer
+    D3D12DeviceRemovedExtendedData = stub_D3D12DeviceRemovedExtendedData
+    D3D12EnableExperimentalFeatures = stub_D3D12EnableExperimentalFeatures
+    D3D12GetDebugInterface = stub_D3D12GetDebugInterface
+    D3D12GetInterface = stub_D3D12GetInterface
+    D3D12PIXEventsReplaceBlock = stub_D3D12PIXEventsReplaceBlock
+    D3D12PIXGetThreadInfo = stub_D3D12PIXGetThreadInfo
+    D3D12PIXNotifyWakeFromFenceSignal = stub_D3D12PIXNotifyWakeFromFenceSignal
+    D3D12PIXReportCounter = stub_D3D12PIXReportCounter
+    D3D12SerializeRootSignature = stub_D3D12SerializeRootSignature
+    D3D12SerializeVersionedRootSignature = stub_D3D12SerializeVersionedRootSignature
+    GetBehaviorValue = stub_GetBehaviorValue
+    SetAppCompatStringPointer = stub_SetAppCompatStringPointer
+    ord_101 = stub_ord_101 @101 NONAME
+    ord_102 = stub_ord_102 @102 NONAME

@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Dados locais do sistema (banco, rostos cadastrados, capturas, eventos)
+dados/
+
+# Modelos de IA: são baixados pelo instalar.bat (python -m ppsecurity.ai.models)
+models/*.onnx
+models/**/*.onnx
+models/alpr/
+
+# Vídeos e imagens de teste de câmeras reais (LGPD)
+/*.mp4
+/*.jpg
+/*.png
+*.avi
+*.mkv
+tests/data/rosto_real.jpg
+
+# Planilha de dispositivos (pode conter IPs e senhas)
+importar/*.xlsx
+importar/*.xls
+importar/*.csv
+
+# Empacotamento: saídas geradas
+empacotar/build/
+empacotar/dist/
+empacotar/saida/
+empacotar/ponte/*.dll
+*.exe
+
+# Chaves de licença (a privada nunca fica no projeto)
+*.key
+*.pem
+*.lic
+
+# Ferramentas locais
+.claude/
+.agents/
+skills-lock.json
+.vscode/
+.idea/
+Thumbs.db
